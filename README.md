@@ -12,7 +12,7 @@ This action opens a new issue on GitHub with a title, body and a list of assigne
 
 ### `title`
 
-**Required** The title of the issue
+**Required** The title of the issues
 
 ### `body`
 
